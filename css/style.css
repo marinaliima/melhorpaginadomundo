@@ -1,0 +1,35 @@
+html {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(150, 227, 219);
+    color: whitesmoke;
+    font-family:'Times New Roman', Times, serif;
+    padding: 40px;
+}
+
+h1 {
+    color: teal;
+    font-size: 48px;
+}
+
+h2 {
+    color: rgb(178, 126, 184);
+    font-size: 28px;
+    padding-top: 50px;
+}
+
+h3 {
+    color: rgb(204, 160, 167);
+    padding-left: 30px;
+    font-size: 20px;
+}
+
+p {
+    color: whitesmoke;
+    padding-left: 30px;
+    font-size: 18px;
+}
